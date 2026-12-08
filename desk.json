@@ -1,0 +1,55 @@
+{
+  "updated": "2026-12-08T23:40:28+00:00",
+  "status": "ok",
+  "modo": "SIMULAÇÃO",
+  "started": "2026-12-08T23:40:27+00:00",
+  "capital_inicial": 1000,
+  "equity": 1000,
+  "pnl": 0,
+  "pnl_pct": 0.0,
+  "cash": 1000,
+  "halted": false,
+  "open": [],
+  "closed": [],
+  "stats": {
+    "scout_achados": 0,
+    "analyst_signal": 0,
+    "analyst_noise": 0,
+    "skeptic_kill": 0,
+    "skeptic_pass": 0,
+    "risk_approve": 0,
+    "risk_reject": 0,
+    "executor_simulado": 0,
+    "executor_cancelado": 0,
+    "trades_fechados": 0,
+    "win_rate": null,
+    "stops": 0
+  },
+  "events": [
+    {
+      "t": "2026-12-08T23:40:28+00:00",
+      "run": "20261208T234027Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    }
+  ],
+  "regras": {
+    "markets": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "XRPUSDT",
+      "DOGEUSDT"
+    ],
+    "risk_per_trade": 0.01,
+    "max_open": 3,
+    "daily_loss_halt": 0.03
+  }
+}
