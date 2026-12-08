@@ -1,0 +1,31 @@
+name: Atualizar dados MEXC
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data-push
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar dados públicos da MEXC
+        run: |
+          node -e '
+          const P=["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","DOGEUSDT"],A="https://api.mexc.com/api/v3";
+          (async()=>{
+            const tickers=await Promise.all(P.map(p=>fetch(`${A}/ticker/24hr?symbol=${p}`).then(r=>r.json())));
+            const klines={};
+            for(const p of P) klines[p]=await fetch(`${A}/klines?symbol=${p}&interval=60m&limit=48`).then(r=>r.json());
+            require("fs").writeFileSync("data.json",JSON.stringify({updated:new Date().toISOString(),tickers,klines}));
+          })()'
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "Atualizar dados" && git pull --rebase && git push)

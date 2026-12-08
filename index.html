@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading 101 — Aprende os fundamentos</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#8b949e;--up:#3fb950;--down:#f85149;--acc:#58a6ff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+  header{padding:64px 20px 40px;text-align:center;background:linear-gradient(180deg,#0f1b2d,var(--bg))}
+  header h1{margin:0 0 10px;font-size:2.4rem}
+  header p{color:var(--mut);max-width:620px;margin:0 auto}
+  nav{position:sticky;top:0;background:#0d1117ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:18px;justify-content:center;padding:12px;flex-wrap:wrap;z-index:5}
+  nav a{color:var(--mut);text-decoration:none;font-size:.95rem}
+  nav a:hover{color:var(--acc)}
+  main{max-width:900px;margin:0 auto;padding:20px}
+  section{margin:48px 0}
+  h2{border-bottom:1px solid var(--line);padding-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h3{margin:0 0 6px;color:var(--acc)}
+  .warn{border-left:4px solid var(--down);background:#2a1214;padding:12px 16px;border-radius:6px}
+  label{display:block;margin:10px 0 4px;color:var(--mut);font-size:.9rem}
+  input{width:100%;padding:9px;border-radius:6px;border:1px solid var(--line);background:#0d1117;color:var(--txt)}
+  .out{margin-top:14px;padding:12px;background:#0d1117;border-radius:6px;border:1px dashed var(--line)}
+  .out b{color:var(--up)}
+  dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:2px 0 0;color:var(--mut)}
+  svg{max-width:100%}
+  footer{text-align:center;color:var(--mut);padding:30px 20px;border-top:1px solid var(--line);font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>📈 Trading 101</h1>
+  <p>Guia introdutório em português: conceitos base, leitura de gráficos, gestão de risco e ferramentas de cálculo.</p>
+</header>
+<nav>
+  <a href="#conceitos">Conceitos</a><a href="#candles">Candlesticks</a><a href="#risco">Gestão de risco</a>
+  <a href="#calc">Calculadoras</a><a href="#mercado">Mercado ao vivo</a><a href="#mexc">MEXC</a><a href="#mesa">Mesa de Trading</a><a href="#glossario">Glossário</a>
+</nav>
+<main>
+
+<section class="warn">
+  <b>Aviso:</b> conteúdo apenas educativo, não é aconselhamento financeiro. Negociar em mercados envolve risco de perda parcial ou total do capital. Nunca arrisques dinheiro de que precisas.
+</section>
+
+<section id="conceitos">
+  <h2>Conceitos essenciais</h2>
+  <div class="grid">
+    <div class="card"><h3>O que é trading?</h3>Comprar e vender ativos (ações, ETFs, moedas, cripto) com o objetivo de lucrar com variações de preço num prazo curto ou médio.</div>
+    <div class="card"><h3>Trading vs. investir</h3>Investir foca-se no longo prazo e em fundamentos. Trading procura movimentos de curto prazo e exige mais tempo, disciplina e custos.</div>
+    <div class="card"><h3>Long e Short</h3><i>Long</i>: compras a esperar subida. <i>Short</i>: vendes a esperar descida (envolve risco acrescido).</div>
+    <div class="card"><h3>Análise técnica</h3>Estudo de preço e volume em gráficos: tendências, suportes, resistências e indicadores.</div>
+    <div class="card"><h3>Análise fundamental</h3>Avaliação do valor de uma empresa: resultados, dívida, setor, macroeconomia.</div>
+    <div class="card"><h3>Psicologia</h3>Medo e ganância destroem mais contas do que qualquer estratégia. Ter um plano e cumpri-lo é metade do trabalho.</div>
+  </div>
+</section>
+
+<section id="candles">
+  <h2>Ler um candlestick</h2>
+  <p>Cada vela mostra a <b>abertura</b>, <b>fecho</b>, <b>máximo</b> e <b>mínimo</b> de um período.</p>
+  <svg viewBox="0 0 520 220" role="img" aria-label="Velas de alta e baixa">
+    <g stroke-width="2">
+      <line x1="120" y1="20" x2="120" y2="200" stroke="#3fb950"/><rect x="95" y="60" width="50" height="95" fill="#3fb950"/>
+      <line x1="380" y1="20" x2="380" y2="200" stroke="#f85149"/><rect x="355" y="60" width="50" height="95" fill="#f85149"/>
+    </g>
+    <g fill="#e6edf3" font-size="13" font-family="sans-serif">
+      <text x="60" y="215">Alta (verde)</text><text x="325" y="215">Baixa (vermelha)</text>
+      <text x="150" y="68">Fecho</text><text x="150" y="160">Abertura</text>
+      <text x="410" y="68">Abertura</text><text x="410" y="160">Fecho</text>
+      <text x="150" y="28">Máximo</text><text x="150" y="198">Mínimo</text>
+    </g>
+  </svg>
+</section>
+
+<section id="risco">
+  <h2>Gestão de risco</h2>
+  <div class="grid">
+    <div class="card"><h3>Regra dos 1–2%</h3>Arrisca no máximo 1–2% do capital por operação. Assim, uma série de perdas não te elimina.</div>
+    <div class="card"><h3>Stop-loss</h3>Ordem que fecha a posição se o preço atingir um nível de perda pré-definido.</div>
+    <div class="card"><h3>Rácio risco/retorno</h3>Procura operações onde o ganho potencial seja superior ao risco (ex.: 1:2 ou melhor).</div>
+    <div class="card"><h3>Diversificação</h3>Não concentres tudo num só ativo, setor ou ideia.</div>
+  </div>
+</section>
+
+<section id="calc">
+  <h2>Calculadoras</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Tamanho da posição</h3>
+      <label>Capital (€)</label><input id="cap" type="number" value="5000">
+      <label>Risco por operação (%)</label><input id="rp" type="number" value="1" step="0.1">
+      <label>Preço de entrada</label><input id="ent" type="number" value="100" step="0.01">
+      <label>Preço do stop-loss</label><input id="stp" type="number" value="95" step="0.01">
+      <div class="out" id="o1"></div>
+    </div>
+    <div class="card">
+      <h3>Lucro / perda</h3>
+      <label>Preço de entrada</label><input id="e2" type="number" value="100" step="0.01">
+      <label>Preço de saída</label><input id="s2" type="number" value="110" step="0.01">
+      <label>Quantidade</label><input id="q2" type="number" value="10">
+      <label>Comissões totais (€)</label><input id="c2" type="number" value="2" step="0.01">
+      <div class="out" id="o2"></div>
+    </div>
+  </div>
+</section>
+
+<section id="mercado">
+  <h2>Mercado ao vivo (MEXC)</h2>
+  <p style="color:var(--mut)">Dados públicos da API da MEXC, atualizados a cada 15 s. Só leitura.</p>
+  <div class="card">
+    <table id="tbl" style="width:100%;border-collapse:collapse">
+      <thead><tr style="text-align:left;color:var(--mut)"><th>Par</th><th>Preço</th><th>24h</th><th>Máx 24h</th><th>Mín 24h</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div id="mstat" style="color:var(--mut);font-size:.85rem;margin-top:8px">A carregar…</div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <label>Gráfico de velas (1h, últimas 48)</label>
+    <select id="sym" style="width:100%;padding:9px;border-radius:6px;border:1px solid var(--line);background:#0d1117;color:var(--txt)">
+      <option>BTCUSDT</option><option>ETHUSDT</option><option>SOLUSDT</option><option>XRPUSDT</option><option>DOGEUSDT</option>
+    </select>
+    <canvas id="chart" width="840" height="320" style="width:100%;margin-top:10px"></canvas>
+  </div>
+</section>
+
+<section id="mexc">
+  <h2>Guia: o que é a MEXC</h2>
+  <p>A MEXC é uma <b>corretora centralizada de criptomoedas</b> (exchange) onde se compram, vendem e trocam ativos digitais. Este guia é informativo, não é uma recomendação para a usares.</p>
+  <div class="grid">
+    <div class="card"><h3>Spot</h3>Compras o ativo real (ex.: BTC por USDT). O risco máximo é o valor investido.</div>
+    <div class="card"><h3>Futuros</h3>Contratos com alavancagem. Podes perder mais do que o previsto e ser <b>liquidado</b> se o preço for contra ti.</div>
+    <div class="card"><h3>Taxas</h3>Cobra taxas de <i>maker</i> e <i>taker</i> por operação, mais custos de levantamento. Confirma sempre a tabela atual no site oficial.</div>
+    <div class="card"><h3>Segurança</h3>Ativa 2FA, usa palavra-passe única, cria chaves API só com permissão de leitura e nunca as partilhes. Não guardes todo o capital na corretora.</div>
+    <div class="card"><h3>Regulação</h3>Verifica se a plataforma pode operar no teu país e que implicações fiscais tens (em Portugal, consulta a AT ou um contabilista).</div>
+    <div class="card"><h3>Riscos</h3>Volatilidade extrema, risco da contraparte (a corretora), moedas pouco líquidas e esquemas de promoção enganosos.</div>
+  </div>
+</section>
+
+<section id="mesa">
+  <h2>Mesa de Trading — 6 agentes (simulação)</h2>
+  <p style="color:var(--mut)">Corre de hora a hora: SCOUT → ANALYST → SKEPTIC → RISK → EXECUTOR, com o LOGGER a registar tudo. Dinheiro fictício, nenhuma ordem real.</p>
+  <div class="grid" id="deskKpi"><div class="card">A mesa ainda não correu. Os dados aparecem depois do primeiro ciclo.</div></div>
+  <div class="card" style="margin-top:14px"><h3>Posições abertas</h3><div id="deskOpen" style="color:var(--mut)">—</div></div>
+  <div class="card" style="margin-top:14px"><h3>Placar dos agentes</h3><div id="deskStats" style="color:var(--mut)">—</div></div>
+  <div class="card" style="margin-top:14px"><h3>Últimas decisões</h3><div id="deskFeed" style="font-size:.88rem;max-height:420px;overflow:auto">—</div></div>
+</section>
+
+<section id="glossario">
+  <h2>Glossário</h2>
+  <dl>
+    <dt>Bid / Ask</dt><dd>Melhor preço de compra / melhor preço de venda disponível.</dd>
+    <dt>Spread</dt><dd>Diferença entre ask e bid; é um custo implícito.</dd>
+    <dt>Volume</dt><dd>Quantidade negociada num período.</dd>
+    <dt>Alavancagem</dt><dd>Usar capital emprestado para ampliar a exposição; amplia também as perdas.</dd>
+    <dt>Suporte / Resistência</dt><dd>Níveis onde o preço tende a travar a queda / a subida.</dd>
+    <dt>Média móvel</dt><dd>Média dos preços de fecho dos últimos N períodos, suaviza o ruído.</dd>
+    <dt>RSI</dt><dd>Indicador de 0 a 100 que mede a força do movimento recente; é usado para ver sobrecompra/sobrevenda.</dd>
+    <dt>Drawdown</dt><dd>Queda do pico até ao vale da conta.</dd>
+  </dl>
+</section>
+
+</main>
+<footer>Feito para fins educativos · Não constitui aconselhamento financeiro</footer>
+
+<script>
+const $=id=>document.getElementById(id), eur=n=>n.toLocaleString('pt-PT',{style:'currency',currency:'EUR'});
+function c1(){
+  const cap=+$('cap').value, r=+$('rp').value/100, e=+$('ent').value, s=+$('stp').value;
+  const risk=cap*r, per=Math.abs(e-s);
+  $('o1').innerHTML = per>0 ? `Risco máximo: <b>${eur(risk)}</b><br>Quantidade: <b>${Math.floor(risk/per)}</b> unidades<br>Valor da posição: <b>${eur(Math.floor(risk/per)*e)}</b>` : 'Entrada e stop não podem ser iguais.';
+}
+function c2(){
+  const e=+$('e2').value,s=+$('s2').value,q=+$('q2').value,c=+$('c2').value;
+  const pl=(s-e)*q-c, pct=e*q?pl/(e*q)*100:0;
+  $('o2').innerHTML=`Resultado: <b style="color:${pl>=0?'var(--up)':'var(--down)'}">${eur(pl)}</b> (${pct.toFixed(2)}%)`;
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',()=>{c1();c2()}));
+c1();c2();
+
+// ---- MEXC dados públicos ----
+const API='https://api.mexc.com/api/v3', PAIRS=['BTCUSDT','ETHUSDT','SOLUSDT','XRPUSDT','DOGEUSDT'];
+const fmt=n=>(+n).toLocaleString('pt-PT',{maximumFractionDigits:+n<1?5:2});
+let snap=null, live=true;
+async function getSnap(){ if(!snap){ try{ snap=await fetch('data.json',{cache:'no-store'}).then(r=>r.json()); }catch(e){} } return snap; }
+async function loadTable(){
+  try{
+    let rows;
+    try{ rows=await Promise.all(PAIRS.map(p=>fetch(`${API}/ticker/24hr?symbol=${p}`).then(r=>r.json()))); live=true; }
+    catch(e){ live=false; snap=null; const s=await getSnap(); rows=s.tickers; }
+    $('tbl').tBodies[0].innerHTML=rows.map(t=>{
+      const ch=+t.priceChangePercent*100, col=ch>=0?'var(--up)':'var(--down)';
+      return `<tr style="border-top:1px solid var(--line)"><td>${t.symbol.replace('USDT','/USDT')}</td><td>${fmt(t.lastPrice)}</td><td style="color:${col}">${ch.toFixed(2)}%</td><td>${fmt(t.highPrice)}</td><td>${fmt(t.lowPrice)}</td></tr>`;
+    }).join('');
+    $('mstat').textContent=live?'Ao vivo · '+new Date().toLocaleTimeString('pt-PT'):'Snapshot de '+new Date(snap.updated).toLocaleString('pt-PT')+' (atualiza a cada ~10 min)';
+  }catch(e){ $('mstat').textContent='Não foi possível obter dados da MEXC (o navegador pode bloquear o pedido).'; }
+}
+async function loadChart(){
+  const cv=$('chart'),g=cv.getContext('2d'),W=cv.width,H=cv.height;
+  g.clearRect(0,0,W,H);
+  try{
+    let k;
+    try{ k=await fetch(`${API}/klines?symbol=${$('sym').value}&interval=60m&limit=48`).then(r=>r.json()); }
+    catch(e){ k=(await getSnap()).klines[$('sym').value]; }
+    const hi=Math.max(...k.map(c=>+c[2])),lo=Math.min(...k.map(c=>+c[3])),pad=24,w=(W-pad*2)/k.length;
+    const y=v=>pad+(hi-v)/(hi-lo)*(H-pad*2);
+    g.font='12px sans-serif';g.fillStyle='#8b949e';g.fillText(fmt(hi),4,12);g.fillText(fmt(lo),4,H-4);
+    k.forEach((c,i)=>{
+      const [o,h,l,cl]=[+c[1],+c[2],+c[3],+c[4]],x=pad+i*w+w/2,col=cl>=o?'#3fb950':'#f85149';
+      g.strokeStyle=g.fillStyle=col;g.beginPath();g.moveTo(x,y(h));g.lineTo(x,y(l));g.stroke();
+      g.fillRect(x-w*.3,Math.min(y(o),y(cl)),w*.6,Math.max(1,Math.abs(y(o)-y(cl))));
+    });
+  }catch(e){ g.fillStyle='#8b949e';g.fillText('Gráfico indisponível.',20,30); }
+}
+$('sym').addEventListener('change',loadChart);
+loadTable();loadChart();setInterval(loadTable,15000);
+
+// ---- Mesa de trading ----
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KCOL={ACHADO:'var(--acc)',SIGNAL:'var(--up)',NOISE:'var(--mut)',KILL:'var(--down)',PASS:'var(--up)',APPROVE:'var(--up)',REJECT:'var(--down)',SIMULADO:'var(--up)',CANCELADO:'var(--down)',FECHO:'var(--acc)',HALT:'var(--down)',PARAGEM:'var(--down)'};
+async function loadDesk(){
+  let d; try{ d=await fetch('desk.json',{cache:'no-store'}).then(r=>r.json()); }catch(e){ return; }
+  const col=d.pnl>=0?'var(--up)':'var(--down)';
+  $('deskKpi').innerHTML=[
+    ['Equity',`${fmt(d.equity)} USDT`],['P&L',`<span style="color:${col}">${d.pnl>=0?'+':''}${fmt(d.pnl)} (${(d.pnl_pct*100).toFixed(2)}%)</span>`],
+    ['Estado',d.halted?'<span style="color:var(--down)">PARADA (perda diária)</span>':esc(d.status)],
+    ['Último ciclo',new Date(d.updated).toLocaleString('pt-PT')]
+  ].map(([k,v])=>`<div class="card"><div style="color:var(--mut);font-size:.85rem">${k}</div><div style="font-size:1.3rem">${v}</div></div>`).join('');
+  $('deskOpen').innerHTML=d.open.length?d.open.map(p=>`${esc(p.asset)} · qtd ${fmt(p.qty)} · entrada ${fmt(p.entry)} · stop ${fmt(p.stop)} · alvo ${fmt(p.target)} · último ${fmt(p.last)}`).join('<br>'):'Nenhuma.';
+  const s=d.stats;
+  $('deskStats').innerHTML=`SCOUT: ${s.scout_achados} achados · ANALYST: ${s.analyst_signal} sinais / ${s.analyst_noise} ruído · SKEPTIC: ${s.skeptic_kill} kills / ${s.skeptic_pass} pass · RISK: ${s.risk_approve} aprovadas / ${s.risk_reject} rejeitadas · EXECUTOR: ${s.executor_simulado} simuladas / ${s.executor_cancelado} canceladas · Fechadas: ${s.trades_fechados}${s.win_rate!=null?` (taxa de acerto ${(s.win_rate*100).toFixed(0)}%, ${s.stops} stops)`:''}`;
+  $('deskFeed').innerHTML=d.events.slice().reverse().map(e=>{
+    const {t,run,agent,kind,...rest}=e;
+    const info=rest.motivos?rest.motivos.join('; '):(rest.condicao||rest.trigger||rest.motivo||rest.erro||'');
+    return `<div style="border-top:1px solid var(--line);padding:6px 0"><span style="color:var(--mut)">${new Date(t).toLocaleString('pt-PT')}</span> <b>${esc(agent)}</b> <b style="color:${KCOL[kind]||'var(--txt)'}">${esc(kind)}</b> ${esc(rest.asset||'')} — ${esc(info)}</div>`;
+  }).join('')||'—';
+}
+loadDesk();setInterval(loadDesk,60000);
+</script>
+</body>
+</html>
