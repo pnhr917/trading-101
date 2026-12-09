@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T07:50:23+00:00",
+  "updated": "2026-12-09T09:56:28+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 1005.88,
-  "pnl": 5.88,
-  "pnl_pct": 0.0059,
+  "equity": 1005.06,
+  "pnl": 5.06,
+  "pnl_pct": 0.0051,
   "cash": 749.62,
   "halted": false,
   "open": [
@@ -18,7 +18,7 @@
       "stop": 46306.2,
       "target": 48762.6,
       "opened": "2026-12-09T03:14:27+00:00",
-      "last": 48304.93,
+      "last": 48150.0,
       "fees": 0.250125010005
     }
   ],
@@ -242,6 +242,19 @@
       "motivos": [
         "conta spot: não é possível vender a descoberto",
         "preço já fugiu do sinal"
+      ]
+    },
+    {
+      "t": "2026-12-09T09:56:28+00:00",
+      "run": "20261209T095627Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
       ]
     }
   ],
