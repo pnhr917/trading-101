@@ -1,25 +1,37 @@
 {
-  "updated": "2026-12-09T01:23:19+00:00",
+  "updated": "2026-12-09T03:14:27+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 1000,
-  "pnl": 0,
-  "pnl_pct": 0.0,
-  "cash": 1000,
+  "equity": 999.75,
+  "pnl": -0.25,
+  "pnl_pct": -0.0003,
+  "cash": 749.62,
   "halted": false,
-  "open": [],
+  "open": [
+    {
+      "id": "BTCUSDT-20261209T031425Z",
+      "asset": "BTCUSDT",
+      "qty": 0.00530504,
+      "entry": 47148.5625,
+      "stop": 46306.2,
+      "target": 48762.6,
+      "opened": "2026-12-09T03:14:27+00:00",
+      "last": 47148.5625,
+      "fees": 0.250125010005
+    }
+  ],
   "closed": [],
   "stats": {
-    "scout_achados": 0,
-    "analyst_signal": 0,
-    "analyst_noise": 0,
+    "scout_achados": 2,
+    "analyst_signal": 1,
+    "analyst_noise": 1,
     "skeptic_kill": 0,
-    "skeptic_pass": 0,
-    "risk_approve": 0,
+    "skeptic_pass": 1,
+    "risk_approve": 1,
     "risk_reject": 0,
-    "executor_simulado": 0,
+    "executor_simulado": 1,
     "executor_cancelado": 0,
     "trades_fechados": 0,
     "win_rate": null,
@@ -51,6 +63,103 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-09T03:14:25+00:00",
+      "run": "20261209T031425Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "BTCUSDT",
+      "direction": "LONG",
+      "trigger": "SMA10 cruzou acima da SMA30",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-09T03:00:00+00:00",
+      "price": 47034.29
+    },
+    {
+      "t": "2026-12-09T03:14:25+00:00",
+      "run": "20261209T031425Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "SOLUSDT",
+      "direction": "SHORT",
+      "trigger": "movimento 1h -1.53%",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-09T03:00:00+00:00",
+      "price": 59.07
+    },
+    {
+      "t": "2026-12-09T03:14:26+00:00",
+      "run": "20261209T031425Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "BTCUSDT",
+      "direction": "LONG",
+      "entry": 47125.0,
+      "stop": 46306.2,
+      "target": 48762.6,
+      "condicao": "Compra perto de 47125.0 enquanto SMA10 > SMA30; tese errada se o preço tocar 46306.2",
+      "metricas": {
+        "spread": 2.12e-07,
+        "profundidade_usd": 617266,
+        "volume_24h_usd": 174468911,
+        "atr_1h": 545.868
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-09T03:14:26+00:00",
+      "run": "20261209T031425Z",
+      "agent": "SKEPTIC",
+      "kind": "PASS",
+      "asset": "BTCUSDT",
+      "motivos": [
+        "nenhuma objeção encontrada"
+      ]
+    },
+    {
+      "t": "2026-12-09T03:14:26+00:00",
+      "run": "20261209T031425Z",
+      "agent": "RISK",
+      "kind": "APPROVE",
+      "asset": "BTCUSDT",
+      "qty": 0.00530504,
+      "notional": 250.0,
+      "risco_max": 4.34,
+      "stop": 46306.2,
+      "target": 48762.6,
+      "notas": [
+        "tamanho reduzido pelo limite de exposição"
+      ]
+    },
+    {
+      "t": "2026-12-09T03:14:27+00:00",
+      "run": "20261209T031425Z",
+      "agent": "EXECUTOR",
+      "kind": "SIMULADO",
+      "asset": "BTCUSDT",
+      "qty": 0.00530504,
+      "fill": 47148.6,
+      "stop": 46306.2,
+      "target": 48762.6,
+      "taxa": 0.2501
+    },
+    {
+      "t": "2026-12-09T03:14:27+00:00",
+      "run": "20261209T031425Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "SOLUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 0.000169,
+        "profundidade_usd": 1736685,
+        "volume_24h_usd": 72406125,
+        "atr_1h": 0.660714
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
