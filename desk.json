@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T03:14:27+00:00",
+  "updated": "2026-12-09T05:35:54+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 999.75,
-  "pnl": -0.25,
-  "pnl_pct": -0.0003,
+  "equity": 1002.21,
+  "pnl": 2.21,
+  "pnl_pct": 0.0022,
   "cash": 749.62,
   "halted": false,
   "open": [
@@ -18,16 +18,16 @@
       "stop": 46306.2,
       "target": 48762.6,
       "opened": "2026-12-09T03:14:27+00:00",
-      "last": 47148.5625,
+      "last": 47613.05,
       "fees": 0.250125010005
     }
   ],
   "closed": [],
   "stats": {
-    "scout_achados": 2,
-    "analyst_signal": 1,
+    "scout_achados": 3,
+    "analyst_signal": 2,
     "analyst_noise": 1,
-    "skeptic_kill": 0,
+    "skeptic_kill": 1,
     "skeptic_pass": 1,
     "risk_approve": 1,
     "risk_reject": 0,
@@ -160,6 +160,47 @@
         "atr_1h": 0.660714
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-09T05:35:54+00:00",
+      "run": "20261209T053553Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "DOGEUSDT",
+      "direction": "SHORT",
+      "trigger": "SMA10 cruzou abaixo da SMA30",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-09T05:00:00+00:00",
+      "price": 0.04838
+    },
+    {
+      "t": "2026-12-09T05:35:54+00:00",
+      "run": "20261209T053553Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "DOGEUSDT",
+      "direction": "SHORT",
+      "entry": 0.04834,
+      "stop": 0.0488543,
+      "target": 0.0473114,
+      "condicao": "Venda perto de 0.04834 enquanto SMA10 < SMA30; tese errada se o preço tocar 0.0488543",
+      "metricas": {
+        "spread": 0.000207,
+        "profundidade_usd": 1032171,
+        "volume_24h_usd": 9130954,
+        "atr_1h": 0.000342857
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-09T05:35:54+00:00",
+      "run": "20261209T053553Z",
+      "agent": "SKEPTIC",
+      "kind": "KILL",
+      "asset": "DOGEUSDT",
+      "motivos": [
+        "conta spot: não é possível vender a descoberto"
+      ]
     }
   ],
   "regras": {
