@@ -1,15 +1,16 @@
 {
-  "updated": "2026-12-09T09:56:28+00:00",
+  "updated": "2026-12-09T11:43:55+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 1005.06,
-  "pnl": 5.06,
-  "pnl_pct": 0.0051,
-  "cash": 749.62,
+  "equity": 1008.05,
+  "pnl": 8.05,
+  "pnl_pct": 0.0081,
+  "cash": 1008.05,
   "halted": false,
-  "open": [
+  "open": [],
+  "closed": [
     {
       "id": "BTCUSDT-20261209T031425Z",
       "asset": "BTCUSDT",
@@ -18,11 +19,14 @@
       "stop": 46306.2,
       "target": 48762.6,
       "opened": "2026-12-09T03:14:27+00:00",
-      "last": 48150.0,
-      "fees": 0.250125010005
+      "last": 48556.69,
+      "fees": 0.250125010005,
+      "exit": 48762.6,
+      "closed": "2026-12-09T11:43:54+00:00",
+      "motivo": "alvo",
+      "pnl": 8.05
     }
   ],
-  "closed": [],
   "stats": {
     "scout_achados": 4,
     "analyst_signal": 3,
@@ -33,8 +37,8 @@
     "risk_reject": 0,
     "executor_simulado": 1,
     "executor_cancelado": 0,
-    "trades_fechados": 0,
-    "win_rate": null,
+    "trades_fechados": 1,
+    "win_rate": 1.0,
     "stops": 0
   },
   "events": [
@@ -247,6 +251,29 @@
     {
       "t": "2026-12-09T09:56:28+00:00",
       "run": "20261209T095627Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-09T11:43:54+00:00",
+      "run": "20261209T114354Z",
+      "agent": "LOGGER",
+      "kind": "FECHO",
+      "asset": "BTCUSDT",
+      "motivo": "alvo",
+      "saida": 48762.6,
+      "pnl": 8.05
+    },
+    {
+      "t": "2026-12-09T11:43:55+00:00",
+      "run": "20261209T114354Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
