@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T05:35:54+00:00",
+  "updated": "2026-12-09T07:50:23+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 1002.21,
-  "pnl": 2.21,
-  "pnl_pct": 0.0022,
+  "equity": 1005.88,
+  "pnl": 5.88,
+  "pnl_pct": 0.0059,
   "cash": 749.62,
   "halted": false,
   "open": [
@@ -18,16 +18,16 @@
       "stop": 46306.2,
       "target": 48762.6,
       "opened": "2026-12-09T03:14:27+00:00",
-      "last": 47613.05,
+      "last": 48304.93,
       "fees": 0.250125010005
     }
   ],
   "closed": [],
   "stats": {
-    "scout_achados": 3,
-    "analyst_signal": 2,
+    "scout_achados": 4,
+    "analyst_signal": 3,
     "analyst_noise": 1,
-    "skeptic_kill": 1,
+    "skeptic_kill": 2,
     "skeptic_pass": 1,
     "risk_approve": 1,
     "risk_reject": 0,
@@ -200,6 +200,48 @@
       "asset": "DOGEUSDT",
       "motivos": [
         "conta spot: não é possível vender a descoberto"
+      ]
+    },
+    {
+      "t": "2026-12-09T07:50:22+00:00",
+      "run": "20261209T075021Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "SOLUSDT",
+      "direction": "SHORT",
+      "trigger": "SMA10 cruzou abaixo da SMA30",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-09T07:00:00+00:00",
+      "price": 59.51
+    },
+    {
+      "t": "2026-12-09T07:50:23+00:00",
+      "run": "20261209T075021Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "SOLUSDT",
+      "direction": "SHORT",
+      "entry": 60.32,
+      "stop": 61.2125,
+      "target": 58.535,
+      "condicao": "Venda perto de 60.32 enquanto SMA10 < SMA30; tese errada se o preço tocar 61.2125",
+      "metricas": {
+        "spread": 0.000166,
+        "profundidade_usd": 1211214,
+        "volume_24h_usd": 73845181,
+        "atr_1h": 0.595
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-09T07:50:23+00:00",
+      "run": "20261209T075021Z",
+      "agent": "SKEPTIC",
+      "kind": "KILL",
+      "asset": "SOLUSDT",
+      "motivos": [
+        "conta spot: não é possível vender a descoberto",
+        "preço já fugiu do sinal"
       ]
     }
   ],
