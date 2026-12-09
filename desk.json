@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09T15:42:38+00:00",
+  "updated": "2026-12-09T17:32:30+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 1011.48,
-  "pnl": 11.48,
-  "pnl_pct": 0.0115,
-  "cash": 248.98,
+  "equity": 998.52,
+  "pnl": -1.48,
+  "pnl_pct": -0.0015,
+  "cash": 496.92,
   "halted": false,
   "open": [
     {
@@ -18,7 +18,7 @@
       "stop": 0.801121,
       "target": 0.837957,
       "opened": "2026-12-09T13:37:48+00:00",
-      "last": 0.8273,
+      "last": 0.805,
       "fees": 0.2521392884409
     },
     {
@@ -29,19 +29,8 @@
       "stop": 49699.3,
       "target": 52577.1,
       "opened": "2026-12-09T15:42:36+00:00",
-      "last": 50683.879275,
+      "last": 50497.69,
       "fees": 0.25312188200365576
-    },
-    {
-      "id": "SOLUSDT-20261209T154234Z",
-      "asset": "SOLUSDT",
-      "qty": 4.03272,
-      "entry": 62.75136,
-      "stop": 61.5446,
-      "target": 65.0707,
-      "opened": "2026-12-09T15:42:37+00:00",
-      "last": 62.75136,
-      "fees": 0.2530586644992
     }
   ],
   "closed": [
@@ -59,21 +48,36 @@
       "closed": "2026-12-09T11:43:54+00:00",
       "motivo": "alvo",
       "pnl": 8.05
+    },
+    {
+      "id": "SOLUSDT-20261209T154234Z",
+      "asset": "SOLUSDT",
+      "qty": 4.03272,
+      "entry": 62.75136,
+      "stop": 61.5446,
+      "target": 65.0707,
+      "opened": "2026-12-09T15:42:37+00:00",
+      "last": 61.69,
+      "fees": 0.2530586644992,
+      "exit": 61.5446,
+      "closed": "2026-12-09T17:32:28+00:00",
+      "motivo": "stop",
+      "pnl": -5.37
     }
   ],
   "stats": {
-    "scout_achados": 14,
+    "scout_achados": 15,
     "analyst_signal": 12,
-    "analyst_noise": 2,
+    "analyst_noise": 3,
     "skeptic_kill": 8,
     "skeptic_pass": 4,
     "risk_approve": 4,
     "risk_reject": 0,
     "executor_simulado": 4,
     "executor_cancelado": 0,
-    "trades_fechados": 1,
-    "win_rate": 1.0,
-    "stops": 0
+    "trades_fechados": 2,
+    "win_rate": 0.5,
+    "stops": 1
   },
   "events": [
     {
@@ -796,6 +800,45 @@
       "motivos": [
         "preço já fugiu do sinal"
       ]
+    },
+    {
+      "t": "2026-12-09T17:32:28+00:00",
+      "run": "20261209T173227Z",
+      "agent": "LOGGER",
+      "kind": "FECHO",
+      "asset": "SOLUSDT",
+      "motivo": "stop",
+      "saida": 61.5446,
+      "pnl": -5.37
+    },
+    {
+      "t": "2026-12-09T17:32:29+00:00",
+      "run": "20261209T173227Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "XRPUSDT",
+      "direction": "SHORT",
+      "trigger": "movimento 1h -1.64%",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-09T17:00:00+00:00",
+      "price": 0.8118
+    },
+    {
+      "t": "2026-12-09T17:32:30+00:00",
+      "run": "20261209T173227Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "XRPUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 0.000124,
+        "profundidade_usd": 746178,
+        "volume_24h_usd": 38368819,
+        "atr_1h": 0.0108571
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
