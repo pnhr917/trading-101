@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T17:32:30+00:00",
+  "updated": "2026-12-09T19:02:48+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 998.52,
-  "pnl": -1.48,
-  "pnl_pct": -0.0015,
+  "equity": 1001.06,
+  "pnl": 1.06,
+  "pnl_pct": 0.0011,
   "cash": 496.92,
   "halted": false,
   "open": [
@@ -18,7 +18,7 @@
       "stop": 0.801121,
       "target": 0.837957,
       "opened": "2026-12-09T13:37:48+00:00",
-      "last": 0.805,
+      "last": 0.8115,
       "fees": 0.2521392884409
     },
     {
@@ -29,7 +29,7 @@
       "stop": 49699.3,
       "target": 52577.1,
       "opened": "2026-12-09T15:42:36+00:00",
-      "last": 50497.69,
+      "last": 50601.59,
       "fees": 0.25312188200365576
     }
   ],
@@ -839,6 +839,19 @@
         "atr_1h": 0.0108571
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-09T19:02:48+00:00",
+      "run": "20261209T190246Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {

@@ -54,3 +54,4 @@
 {"t": "2026-12-09T17:32:28+00:00", "run": "20261209T173227Z", "agent": "LOGGER", "kind": "FECHO", "asset": "SOLUSDT", "motivo": "stop", "saida": 61.5446, "pnl": -5.37}
 {"t": "2026-12-09T17:32:29+00:00", "run": "20261209T173227Z", "agent": "SCOUT", "kind": "ACHADO", "asset": "XRPUSDT", "direction": "SHORT", "trigger": "movimento 1h -1.64%", "source": "MEXC API pública (velas 1h)", "candle_close": "2026-12-09T17:00:00+00:00", "price": 0.8118}
 {"t": "2026-12-09T17:32:30+00:00", "run": "20261209T173227Z", "agent": "ANALYST", "kind": "NOISE", "asset": "XRPUSDT", "motivos": ["tendência de curto prazo não confirma a direção"], "metricas": {"spread": 0.000124, "profundidade_usd": 746178, "volume_24h_usd": 38368819, "atr_1h": 0.0108571}, "fonte": "MEXC API pública"}
+{"t": "2026-12-09T19:02:48+00:00", "run": "20261209T190246Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
