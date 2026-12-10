@@ -98,3 +98,4 @@
 {"t": "2026-12-10T17:38:05+00:00", "run": "20261210T173804Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-10T19:26:42+00:00", "run": "20261210T192640Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-10T21:18:31+00:00", "run": "20261210T211830Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-10T23:25:22+00:00", "run": "20261210T232521Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
