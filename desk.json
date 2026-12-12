@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:30:03+00:00",
+  "updated": "2026-12-12T05:30:04+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -87,18 +87,6 @@
     "stops": 3
   },
   "events": [
-    {
-      "t": "2026-12-10T04:51:15+00:00",
-      "run": "20261210T045113Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "DOGEUSDT",
-      "direction": "SHORT",
-      "trigger": "SMA10 cruzou abaixo da SMA30",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-10T04:00:00+00:00",
-      "price": 0.04866
-    },
     {
       "t": "2026-12-10T04:51:15+00:00",
       "run": "20261210T045113Z",
@@ -895,6 +883,19 @@
     {
       "t": "2026-12-12T03:30:03+00:00",
       "run": "20261212T033002Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-12T05:30:04+00:00",
+      "run": "20261212T053002Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
