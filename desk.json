@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:15:05+00:00",
+  "updated": "2026-12-12T21:05:08+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -87,16 +87,6 @@
     "stops": 3
   },
   "events": [
-    {
-      "t": "2026-12-10T09:14:29+00:00",
-      "run": "20261210T091427Z",
-      "agent": "SKEPTIC",
-      "kind": "KILL",
-      "asset": "BTCUSDT",
-      "motivos": [
-        "conta spot: não é possível vender a descoberto"
-      ]
-    },
     {
       "t": "2026-12-10T09:14:29+00:00",
       "run": "20261210T091427Z",
@@ -904,6 +894,19 @@
         "atr_1h": 0.000257143
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-12T21:05:08+00:00",
+      "run": "20261212T210507Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
