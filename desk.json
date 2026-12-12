@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:04:28+00:00",
+  "updated": "2026-12-12T19:15:05+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -73,9 +73,9 @@
     }
   ],
   "stats": {
-    "scout_achados": 37,
+    "scout_achados": 38,
     "analyst_signal": 24,
-    "analyst_noise": 13,
+    "analyst_noise": 14,
     "skeptic_kill": 20,
     "skeptic_pass": 4,
     "risk_approve": 4,
@@ -87,37 +87,6 @@
     "stops": 3
   },
   "events": [
-    {
-      "t": "2026-12-10T09:14:28+00:00",
-      "run": "20261210T091427Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "DOGEUSDT",
-      "direction": "SHORT",
-      "trigger": "movimento 1h -1.72%",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-10T09:00:00+00:00",
-      "price": 0.04812
-    },
-    {
-      "t": "2026-12-10T09:14:29+00:00",
-      "run": "20261210T091427Z",
-      "agent": "ANALYST",
-      "kind": "SIGNAL",
-      "asset": "BTCUSDT",
-      "direction": "SHORT",
-      "entry": 47616.8,
-      "stop": 48673.3,
-      "target": 45503.9,
-      "condicao": "Venda perto de 47616.8 enquanto SMA10 < SMA30; tese errada se o preço tocar 48673.3",
-      "metricas": {
-        "spread": 2.1e-07,
-        "profundidade_usd": 1215792,
-        "volume_24h_usd": 354672067,
-        "atr_1h": 704.311
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-10T09:14:29+00:00",
       "run": "20261210T091427Z",
@@ -906,6 +875,35 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-12T19:15:04+00:00",
+      "run": "20261212T191503Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "DOGEUSDT",
+      "direction": "SHORT",
+      "trigger": "volume 2.2x a média de 20h",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-12T19:00:00+00:00",
+      "price": 0.04764
+    },
+    {
+      "t": "2026-12-12T19:15:05+00:00",
+      "run": "20261212T191503Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "DOGEUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 0.00021,
+        "profundidade_usd": 641710,
+        "volume_24h_usd": 6407931,
+        "atr_1h": 0.000257143
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
