@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:11:38+00:00",
+  "updated": "2026-12-12T01:35:53+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -87,23 +87,6 @@
     "stops": 3
   },
   "events": [
-    {
-      "t": "2026-12-10T02:57:13+00:00",
-      "run": "20261210T025711Z",
-      "agent": "ANALYST",
-      "kind": "NOISE",
-      "asset": "BTCUSDT",
-      "motivos": [
-        "tendência de curto prazo não confirma a direção"
-      ],
-      "metricas": {
-        "spread": 2.04e-07,
-        "profundidade_usd": 1324489,
-        "volume_24h_usd": 340235120,
-        "atr_1h": 824.855
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-10T02:57:13+00:00",
       "run": "20261210T025711Z",
@@ -903,6 +886,19 @@
     {
       "t": "2026-12-11T23:11:38+00:00",
       "run": "20261211T231137Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-12T01:35:53+00:00",
+      "run": "20261212T013551Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
