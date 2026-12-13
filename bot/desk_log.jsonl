@@ -165,3 +165,6 @@
 {"t": "2026-12-13T06:04:16+00:00", "run": "20261213T060413Z", "agent": "EXECUTOR", "kind": "SIMULADO", "asset": "DOGEUSDT", "qty": 5097.29, "fill": 0.0486743, "stop": 0.0482296, "target": 0.0495507, "taxa": 0.2481}
 {"t": "2026-12-13T08:00:16+00:00", "run": "20261213T080014Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-13T09:49:29+00:00", "run": "20261213T094927Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-13T11:23:27+00:00", "run": "20261213T112327Z", "agent": "LOGGER", "kind": "FECHO", "asset": "ETHUSDT", "motivo": "stop", "saida": 1476.86, "pnl": -2.56}
+{"t": "2026-12-13T11:23:27+00:00", "run": "20261213T112327Z", "agent": "LOGGER", "kind": "FECHO", "asset": "XRPUSDT", "motivo": "stop", "saida": 0.78465, "pnl": -2.52}
+{"t": "2026-12-13T11:23:30+00:00", "run": "20261213T112327Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
