@@ -168,3 +168,6 @@
 {"t": "2026-12-13T11:23:27+00:00", "run": "20261213T112327Z", "agent": "LOGGER", "kind": "FECHO", "asset": "ETHUSDT", "motivo": "stop", "saida": 1476.86, "pnl": -2.56}
 {"t": "2026-12-13T11:23:27+00:00", "run": "20261213T112327Z", "agent": "LOGGER", "kind": "FECHO", "asset": "XRPUSDT", "motivo": "stop", "saida": 0.78465, "pnl": -2.52}
 {"t": "2026-12-13T11:23:30+00:00", "run": "20261213T112327Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-13T13:23:13+00:00", "run": "20261213T132312Z", "agent": "LOGGER", "kind": "FECHO", "asset": "DOGEUSDT", "motivo": "stop", "saida": 0.0482296, "pnl": -2.76}
+{"t": "2026-12-13T13:23:14+00:00", "run": "20261213T132312Z", "agent": "SCOUT", "kind": "ACHADO", "asset": "ETHUSDT", "direction": "SHORT", "trigger": "volume 2.2x a média de 20h", "source": "MEXC API pública (velas 1h)", "candle_close": "2026-12-13T13:00:00+00:00", "price": 1472.92}
+{"t": "2026-12-13T13:23:15+00:00", "run": "20261213T132312Z", "agent": "ANALYST", "kind": "NOISE", "asset": "ETHUSDT", "motivos": ["tendência de curto prazo não confirma a direção"], "metricas": {"spread": 6.78e-06, "profundidade_usd": 417744, "volume_24h_usd": 89219265, "atr_1h": 10.0957}, "fonte": "MEXC API pública"}

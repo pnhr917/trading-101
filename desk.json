@@ -1,27 +1,15 @@
 {
-  "updated": "2026-12-13T11:23:30+00:00",
+  "updated": "2026-12-13T13:23:15+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 986.06,
-  "pnl": -13.94,
-  "pnl_pct": -0.0139,
-  "cash": 739.4,
+  "equity": 985.0,
+  "pnl": -15.0,
+  "pnl_pct": -0.015,
+  "cash": 985.0,
   "halted": false,
-  "open": [
-    {
-      "id": "DOGEUSDT-20261213T060413Z",
-      "asset": "DOGEUSDT",
-      "qty": 5097.29,
-      "entry": 0.048674325,
-      "stop": 0.0482296,
-      "target": 0.0495507,
-      "opened": "2026-12-13T06:04:16+00:00",
-      "last": 0.04839,
-      "fees": 0.24810715007925
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "BTCUSDT-20261209T031425Z",
@@ -112,59 +100,38 @@
       "closed": "2026-12-13T11:23:27+00:00",
       "motivo": "stop",
       "pnl": -2.52
+    },
+    {
+      "id": "DOGEUSDT-20261213T060413Z",
+      "asset": "DOGEUSDT",
+      "qty": 5097.29,
+      "entry": 0.048674325,
+      "stop": 0.0482296,
+      "target": 0.0495507,
+      "opened": "2026-12-13T06:04:16+00:00",
+      "last": 0.04787,
+      "fees": 0.24810715007925,
+      "exit": 0.0482296,
+      "closed": "2026-12-13T13:23:13+00:00",
+      "motivo": "stop",
+      "pnl": -2.76
     }
   ],
   "stats": {
-    "scout_achados": 41,
+    "scout_achados": 42,
     "analyst_signal": 27,
-    "analyst_noise": 14,
+    "analyst_noise": 15,
     "skeptic_kill": 20,
     "skeptic_pass": 7,
     "risk_approve": 7,
     "risk_reject": 0,
     "executor_simulado": 7,
     "executor_cancelado": 0,
-    "trades_fechados": 6,
-    "win_rate": 0.167,
-    "stops": 5
+    "trades_fechados": 7,
+    "win_rate": 0.143,
+    "stops": 6
   },
   "events": [
-    {
-      "t": "2026-12-11T15:38:45+00:00",
-      "run": "20261211T153844Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "SOLUSDT",
-      "direction": "SHORT",
-      "trigger": "volume 2.9x a média de 20h; movimento 1h -1.77%",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-11T15:00:00+00:00",
-      "price": 56.05
-    },
-    {
-      "t": "2026-12-11T15:38:45+00:00",
-      "run": "20261211T153844Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "XRPUSDT",
-      "direction": "SHORT",
-      "trigger": "volume 2.9x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-11T15:00:00+00:00",
-      "price": 0.7615
-    },
-    {
-      "t": "2026-12-11T15:38:45+00:00",
-      "run": "20261211T153844Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "DOGEUSDT",
-      "direction": "SHORT",
-      "trigger": "volume 2.7x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-11T15:00:00+00:00",
-      "price": 0.04613
-    },
     {
       "t": "2026-12-11T15:38:46+00:00",
       "run": "20261211T153844Z",
@@ -938,6 +905,45 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-13T13:23:13+00:00",
+      "run": "20261213T132312Z",
+      "agent": "LOGGER",
+      "kind": "FECHO",
+      "asset": "DOGEUSDT",
+      "motivo": "stop",
+      "saida": 0.0482296,
+      "pnl": -2.76
+    },
+    {
+      "t": "2026-12-13T13:23:14+00:00",
+      "run": "20261213T132312Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "ETHUSDT",
+      "direction": "SHORT",
+      "trigger": "volume 2.2x a média de 20h",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-13T13:00:00+00:00",
+      "price": 1472.92
+    },
+    {
+      "t": "2026-12-13T13:23:15+00:00",
+      "run": "20261213T132312Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "ETHUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 6.78e-06,
+        "profundidade_usd": 417744,
+        "volume_24h_usd": 89219265,
+        "atr_1h": 10.0957
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
