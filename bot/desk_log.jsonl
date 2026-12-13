@@ -163,3 +163,4 @@
 {"t": "2026-12-13T06:04:15+00:00", "run": "20261213T060413Z", "agent": "SKEPTIC", "kind": "PASS", "asset": "DOGEUSDT", "motivos": ["nenhuma objeção encontrada"]}
 {"t": "2026-12-13T06:04:15+00:00", "run": "20261213T060413Z", "agent": "RISK", "kind": "APPROVE", "asset": "DOGEUSDT", "qty": 5097.29, "notional": 248.09, "risco_max": 2.24, "stop": 0.0482296, "target": 0.0495507, "notas": ["tamanho reduzido pelo limite de exposição"]}
 {"t": "2026-12-13T06:04:16+00:00", "run": "20261213T060413Z", "agent": "EXECUTOR", "kind": "SIMULADO", "asset": "DOGEUSDT", "qty": 5097.29, "fill": 0.0486743, "stop": 0.0482296, "target": 0.0495507, "taxa": 0.2481}
+{"t": "2026-12-13T08:00:16+00:00", "run": "20261213T080014Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
