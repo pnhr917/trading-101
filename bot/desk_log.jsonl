@@ -145,3 +145,4 @@
 {"t": "2026-12-12T19:15:05+00:00", "run": "20261212T191503Z", "agent": "ANALYST", "kind": "NOISE", "asset": "DOGEUSDT", "motivos": ["tendência de curto prazo não confirma a direção"], "metricas": {"spread": 0.00021, "profundidade_usd": 641710, "volume_24h_usd": 6407931, "atr_1h": 0.000257143}, "fonte": "MEXC API pública"}
 {"t": "2026-12-12T21:05:08+00:00", "run": "20261212T210507Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-12T22:19:28+00:00", "run": "20261212T221926Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-13T00:06:53+00:00", "run": "20261213T000652Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
