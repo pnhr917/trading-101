@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:21:41+00:00",
+  "updated": "2026-12-14T20:24:59+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -162,25 +162,6 @@
     "stops": 8
   },
   "events": [
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "ANALYST",
-      "kind": "SIGNAL",
-      "asset": "ETHUSDT",
-      "direction": "LONG",
-      "entry": 1489.13,
-      "stop": 1476.86,
-      "target": 1513.66,
-      "condicao": "Compra perto de 1489.13 enquanto SMA10 > SMA30; tese errada se o preço tocar 1476.86",
-      "metricas": {
-        "spread": 6.72e-06,
-        "profundidade_usd": 356728,
-        "volume_24h_usd": 69365031,
-        "atr_1h": 8.17714
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-13T06:04:14+00:00",
       "run": "20261213T060413Z",
@@ -957,6 +938,19 @@
     {
       "t": "2026-12-14T18:21:41+00:00",
       "run": "20261214T182139Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-14T20:24:59+00:00",
+      "run": "20261214T202458Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
