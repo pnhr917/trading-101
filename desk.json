@@ -1,27 +1,15 @@
 {
-  "updated": "2026-12-14T16:41:42+00:00",
+  "updated": "2026-12-14T18:21:41+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 979.92,
-  "pnl": -20.08,
-  "pnl_pct": -0.0201,
-  "cash": 736.07,
+  "equity": 978.3,
+  "pnl": -21.7,
+  "pnl_pct": -0.0217,
+  "cash": 978.3,
   "halted": false,
-  "open": [
-    {
-      "id": "SOLUSDT-20261214T034116Z",
-      "asset": "SOLUSDT",
-      "qty": 4.25933,
-      "entry": 57.64881,
-      "stop": 56.9271,
-      "target": 59.0357,
-      "opened": "2026-12-14T03:41:18+00:00",
-      "last": 57.25,
-      "fees": 0.2455453058973
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "BTCUSDT-20261209T031425Z",
@@ -142,6 +130,21 @@
       "closed": "2026-12-14T03:41:16+00:00",
       "motivo": "stop",
       "pnl": -3.13
+    },
+    {
+      "id": "SOLUSDT-20261214T034116Z",
+      "asset": "SOLUSDT",
+      "qty": 4.25933,
+      "entry": 57.64881,
+      "stop": 56.9271,
+      "target": 59.0357,
+      "opened": "2026-12-14T03:41:18+00:00",
+      "last": 56.64,
+      "fees": 0.2455453058973,
+      "exit": 56.9271,
+      "closed": "2026-12-14T18:21:39+00:00",
+      "motivo": "stop",
+      "pnl": -3.56
     }
   ],
   "stats": {
@@ -154,35 +157,11 @@
     "risk_reject": 0,
     "executor_simulado": 9,
     "executor_cancelado": 0,
-    "trades_fechados": 8,
-    "win_rate": 0.125,
-    "stops": 7
+    "trades_fechados": 9,
+    "win_rate": 0.111,
+    "stops": 8
   },
   "events": [
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "XRPUSDT",
-      "direction": "LONG",
-      "trigger": "volume 2.4x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-13T06:00:00+00:00",
-      "price": 0.7909
-    },
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "DOGEUSDT",
-      "direction": "LONG",
-      "trigger": "volume 2.3x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-13T06:00:00+00:00",
-      "price": 0.04859
-    },
     {
       "t": "2026-12-13T06:04:14+00:00",
       "run": "20261213T060413Z",
@@ -964,6 +943,29 @@
         "atr_1h": 397.959
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-14T18:21:39+00:00",
+      "run": "20261214T182139Z",
+      "agent": "LOGGER",
+      "kind": "FECHO",
+      "asset": "SOLUSDT",
+      "motivo": "stop",
+      "saida": 56.9271,
+      "pnl": -3.56
+    },
+    {
+      "t": "2026-12-14T18:21:41+00:00",
+      "run": "20261214T182139Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
