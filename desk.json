@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T14:58:11+00:00",
+  "updated": "2026-12-14T16:41:42+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 981.37,
-  "pnl": -18.63,
-  "pnl_pct": -0.0186,
+  "equity": 979.92,
+  "pnl": -20.08,
+  "pnl_pct": -0.0201,
   "cash": 736.07,
   "halted": false,
   "open": [
@@ -18,7 +18,7 @@
       "stop": 56.9271,
       "target": 59.0357,
       "opened": "2026-12-14T03:41:18+00:00",
-      "last": 57.59,
+      "last": 57.25,
       "fees": 0.2455453058973
     }
   ],
@@ -145,9 +145,9 @@
     }
   ],
   "stats": {
-    "scout_achados": 51,
+    "scout_achados": 52,
     "analyst_signal": 34,
-    "analyst_noise": 17,
+    "analyst_noise": 18,
     "skeptic_kill": 25,
     "skeptic_pass": 9,
     "risk_approve": 9,
@@ -159,31 +159,6 @@
     "stops": 7
   },
   "events": [
-    {
-      "t": "2026-12-13T03:47:41+00:00",
-      "run": "20261213T034740Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-13T06:04:13+00:00",
-      "run": "20261213T060413Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "ETHUSDT",
-      "direction": "LONG",
-      "trigger": "volume 3.8x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-13T06:00:00+00:00",
-      "price": 1487.85
-    },
     {
       "t": "2026-12-13T06:04:14+00:00",
       "run": "20261213T060413Z",
@@ -960,6 +935,35 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-14T16:41:41+00:00",
+      "run": "20261214T164140Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "BTCUSDT",
+      "direction": "LONG",
+      "trigger": "volume 3.1x a média de 20h",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-14T16:00:00+00:00",
+      "price": 47003.8
+    },
+    {
+      "t": "2026-12-14T16:41:42+00:00",
+      "run": "20261214T164140Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "BTCUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 2.13e-07,
+        "profundidade_usd": 1373630,
+        "volume_24h_usd": 135500190,
+        "atr_1h": 397.959
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
