@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T05:52:27+00:00",
+  "updated": "2026-12-14T08:21:33+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 982.26,
-  "pnl": -17.74,
-  "pnl_pct": -0.0177,
+  "equity": 981.96,
+  "pnl": -18.04,
+  "pnl_pct": -0.018,
   "cash": 736.07,
   "halted": false,
   "open": [
@@ -18,7 +18,7 @@
       "stop": 56.9271,
       "target": 59.0357,
       "opened": "2026-12-14T03:41:18+00:00",
-      "last": 57.8,
+      "last": 57.73,
       "fees": 0.2455453058973
     }
   ],
@@ -145,10 +145,10 @@
     }
   ],
   "stats": {
-    "scout_achados": 48,
-    "analyst_signal": 31,
+    "scout_achados": 49,
+    "analyst_signal": 32,
     "analyst_noise": 17,
-    "skeptic_kill": 22,
+    "skeptic_kill": 23,
     "skeptic_pass": 9,
     "risk_approve": 9,
     "risk_reject": 0,
@@ -159,45 +159,6 @@
     "stops": 7
   },
   "events": [
-    {
-      "t": "2026-12-12T12:15:28+00:00",
-      "run": "20261212T121526Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-12T14:30:24+00:00",
-      "run": "20261212T143022Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-12T16:09:11+00:00",
-      "run": "20261212T160909Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
     {
       "t": "2026-12-12T18:04:28+00:00",
       "run": "20261212T180427Z",
@@ -956,6 +917,47 @@
         "SOLUSDT",
         "XRPUSDT",
         "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-14T08:21:32+00:00",
+      "run": "20261214T082131Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "XRPUSDT",
+      "direction": "SHORT",
+      "trigger": "SMA10 cruzou abaixo da SMA30",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-14T08:00:00+00:00",
+      "price": 0.7834
+    },
+    {
+      "t": "2026-12-14T08:21:33+00:00",
+      "run": "20261214T082131Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "XRPUSDT",
+      "direction": "SHORT",
+      "entry": 0.7822,
+      "stop": 0.79075,
+      "target": 0.7651,
+      "condicao": "Venda perto de 0.7822 enquanto SMA10 < SMA30; tese errada se o preço tocar 0.79075",
+      "metricas": {
+        "spread": 0.000128,
+        "profundidade_usd": 792870,
+        "volume_24h_usd": 18301988,
+        "atr_1h": 0.0057
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-14T08:21:33+00:00",
+      "run": "20261214T082131Z",
+      "agent": "SKEPTIC",
+      "kind": "KILL",
+      "asset": "XRPUSDT",
+      "motivos": [
+        "conta spot: não é possível vender a descoberto"
       ]
     }
   ],
