@@ -196,3 +196,4 @@
 {"t": "2026-12-14T03:41:18+00:00", "run": "20261214T034116Z", "agent": "SKEPTIC", "kind": "PASS", "asset": "SOLUSDT", "motivos": ["nenhuma objeção encontrada"]}
 {"t": "2026-12-14T03:41:18+00:00", "run": "20261214T034116Z", "agent": "RISK", "kind": "APPROVE", "asset": "SOLUSDT", "qty": 4.25933, "notional": 245.47, "risco_max": 2.99, "stop": 56.9271, "target": 59.0357, "notas": ["tamanho reduzido pelo limite de exposição"]}
 {"t": "2026-12-14T03:41:18+00:00", "run": "20261214T034116Z", "agent": "EXECUTOR", "kind": "SIMULADO", "asset": "SOLUSDT", "qty": 4.25933, "fill": 57.6488, "stop": 56.9271, "target": 59.0357, "taxa": 0.2455}
+{"t": "2026-12-14T05:52:27+00:00", "run": "20261214T055225Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
