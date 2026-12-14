@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:24:59+00:00",
+  "updated": "2026-12-14T22:07:05+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -148,10 +148,10 @@
     }
   ],
   "stats": {
-    "scout_achados": 52,
-    "analyst_signal": 34,
-    "analyst_noise": 18,
-    "skeptic_kill": 25,
+    "scout_achados": 54,
+    "analyst_signal": 35,
+    "analyst_noise": 19,
+    "skeptic_kill": 26,
     "skeptic_pass": 9,
     "risk_approve": 9,
     "risk_reject": 0,
@@ -162,72 +162,6 @@
     "stops": 8
   },
   "events": [
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "SKEPTIC",
-      "kind": "PASS",
-      "asset": "ETHUSDT",
-      "motivos": [
-        "nenhuma objeção encontrada"
-      ]
-    },
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "RISK",
-      "kind": "APPROVE",
-      "asset": "ETHUSDT",
-      "qty": 0.166681,
-      "notional": 248.21,
-      "risco_max": 2.05,
-      "stop": 1476.86,
-      "target": 1513.66,
-      "notas": [
-        "tamanho reduzido pelo limite de exposição"
-      ]
-    },
-    {
-      "t": "2026-12-13T06:04:14+00:00",
-      "run": "20261213T060413Z",
-      "agent": "EXECUTOR",
-      "kind": "SIMULADO",
-      "asset": "ETHUSDT",
-      "qty": 0.166681,
-      "fill": 1489.27,
-      "stop": 1476.86,
-      "target": 1513.66,
-      "taxa": 0.2482
-    },
-    {
-      "t": "2026-12-13T06:04:15+00:00",
-      "run": "20261213T060413Z",
-      "agent": "ANALYST",
-      "kind": "SIGNAL",
-      "asset": "XRPUSDT",
-      "direction": "LONG",
-      "entry": 0.7908,
-      "stop": 0.78465,
-      "target": 0.8031,
-      "condicao": "Compra perto de 0.7908 enquanto SMA10 > SMA30; tese errada se o preço tocar 0.78465",
-      "metricas": {
-        "spread": 0.000253,
-        "profundidade_usd": 719276,
-        "volume_24h_usd": 16981709,
-        "atr_1h": 0.0041
-      },
-      "fonte": "MEXC API pública"
-    },
-    {
-      "t": "2026-12-13T06:04:15+00:00",
-      "run": "20261213T060413Z",
-      "agent": "SKEPTIC",
-      "kind": "PASS",
-      "asset": "XRPUSDT",
-      "motivos": [
-        "nenhuma objeção encontrada"
-      ]
-    },
     {
       "t": "2026-12-13T06:04:15+00:00",
       "run": "20261213T060413Z",
@@ -960,6 +894,76 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-14T22:07:03+00:00",
+      "run": "20261214T220701Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "ETHUSDT",
+      "direction": "SHORT",
+      "trigger": "volume 2.1x a média de 20h",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-14T22:00:00+00:00",
+      "price": 1424.84
+    },
+    {
+      "t": "2026-12-14T22:07:03+00:00",
+      "run": "20261214T220701Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "XRPUSDT",
+      "direction": "LONG",
+      "trigger": "volume 2.7x a média de 20h",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-14T22:00:00+00:00",
+      "price": 0.76
+    },
+    {
+      "t": "2026-12-14T22:07:04+00:00",
+      "run": "20261214T220701Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "ETHUSDT",
+      "direction": "SHORT",
+      "entry": 1424.83,
+      "stop": 1447.16,
+      "target": 1380.16,
+      "condicao": "Venda perto de 1424.83 enquanto SMA10 < SMA30; tese errada se o preço tocar 1447.16",
+      "metricas": {
+        "spread": 7.02e-06,
+        "profundidade_usd": 347813,
+        "volume_24h_usd": 123301930,
+        "atr_1h": 14.8893
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-14T22:07:04+00:00",
+      "run": "20261214T220701Z",
+      "agent": "SKEPTIC",
+      "kind": "KILL",
+      "asset": "ETHUSDT",
+      "motivos": [
+        "conta spot: não é possível vender a descoberto"
+      ]
+    },
+    {
+      "t": "2026-12-14T22:07:05+00:00",
+      "run": "20261214T220701Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "XRPUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 0.000132,
+        "profundidade_usd": 1001305,
+        "volume_24h_usd": 25095865,
+        "atr_1h": 0.00621429
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {
