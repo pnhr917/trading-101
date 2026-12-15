@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:39:26+00:00",
+  "updated": "2026-12-15T03:41:49+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -162,16 +162,6 @@
     "stops": 8
   },
   "events": [
-    {
-      "t": "2026-12-13T20:59:27+00:00",
-      "run": "20261213T205926Z",
-      "agent": "SKEPTIC",
-      "kind": "KILL",
-      "asset": "DOGEUSDT",
-      "motivos": [
-        "conta spot: não é possível vender a descoberto"
-      ]
-    },
     {
       "t": "2026-12-13T22:09:29+00:00",
       "run": "20261213T220928Z",
@@ -974,6 +964,19 @@
       "asset": "DOGEUSDT",
       "motivos": [
         "conta spot: não é possível vender a descoberto"
+      ]
+    },
+    {
+      "t": "2026-12-15T03:41:49+00:00",
+      "run": "20261215T034147Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
       ]
     }
   ],
