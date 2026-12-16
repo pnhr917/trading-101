@@ -1,15 +1,27 @@
 {
-  "updated": "2026-12-16T00:14:16+00:00",
+  "updated": "2026-12-16T12:17:19+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 978.3,
-  "pnl": -21.7,
-  "pnl_pct": -0.0217,
-  "cash": 978.3,
+  "equity": 978.05,
+  "pnl": -21.95,
+  "pnl_pct": -0.0219,
+  "cash": 733.27,
   "halted": false,
-  "open": [],
+  "open": [
+    {
+      "id": "SOLUSDT-20261216T121717Z",
+      "asset": "SOLUSDT",
+      "qty": 4.43472,
+      "entry": 55.197585,
+      "stop": 54.3218,
+      "target": 56.8064,
+      "opened": "2026-12-16T12:17:19+00:00",
+      "last": 55.197585,
+      "fees": 0.24478583415120003
+    }
+  ],
   "closed": [
     {
       "id": "BTCUSDT-20261209T031425Z",
@@ -148,85 +160,20 @@
     }
   ],
   "stats": {
-    "scout_achados": 63,
-    "analyst_signal": 43,
+    "scout_achados": 64,
+    "analyst_signal": 44,
     "analyst_noise": 20,
     "skeptic_kill": 34,
-    "skeptic_pass": 9,
-    "risk_approve": 9,
+    "skeptic_pass": 10,
+    "risk_approve": 10,
     "risk_reject": 0,
-    "executor_simulado": 9,
+    "executor_simulado": 10,
     "executor_cancelado": 0,
     "trades_fechados": 9,
     "win_rate": 0.111,
     "stops": 8
   },
   "events": [
-    {
-      "t": "2026-12-13T22:09:30+00:00",
-      "run": "20261213T220928Z",
-      "agent": "EXECUTOR",
-      "kind": "SIMULADO",
-      "asset": "SOLUSDT",
-      "qty": 4.27738,
-      "fill": 57.5988,
-      "stop": 56.9807,
-      "target": 58.7486,
-      "taxa": 0.2464
-    },
-    {
-      "t": "2026-12-13T22:09:31+00:00",
-      "run": "20261213T220928Z",
-      "agent": "ANALYST",
-      "kind": "NOISE",
-      "asset": "XRPUSDT",
-      "motivos": [
-        "tendência de curto prazo não confirma a direção"
-      ],
-      "metricas": {
-        "spread": 0.000127,
-        "profundidade_usd": 636826,
-        "volume_24h_usd": 16676739,
-        "atr_1h": 0.00423571
-      },
-      "fonte": "MEXC API pública"
-    },
-    {
-      "t": "2026-12-14T00:00:40+00:00",
-      "run": "20261214T000037Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-14T01:41:55+00:00",
-      "run": "20261214T014154Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-14T03:41:16+00:00",
-      "run": "20261214T034116Z",
-      "agent": "LOGGER",
-      "kind": "FECHO",
-      "asset": "SOLUSDT",
-      "motivo": "stop",
-      "saida": 56.9807,
-      "pnl": -3.13
-    },
     {
       "t": "2026-12-14T03:41:17+00:00",
       "run": "20261214T034116Z",
@@ -980,6 +927,74 @@
         "atr_1h": 16.3457
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-16T12:17:18+00:00",
+      "run": "20261216T121717Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "SOLUSDT",
+      "direction": "LONG",
+      "trigger": "SMA10 cruzou acima da SMA30",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-16T12:00:00+00:00",
+      "price": 55.35
+    },
+    {
+      "t": "2026-12-16T12:17:19+00:00",
+      "run": "20261216T121717Z",
+      "agent": "ANALYST",
+      "kind": "SIGNAL",
+      "asset": "SOLUSDT",
+      "direction": "LONG",
+      "entry": 55.15,
+      "stop": 54.3218,
+      "target": 56.8064,
+      "condicao": "Compra perto de 55.15 enquanto SMA10 > SMA30; tese errada se o preço tocar 54.3218",
+      "metricas": {
+        "spread": 0.000181,
+        "profundidade_usd": 1388596,
+        "volume_24h_usd": 72978707,
+        "atr_1h": 0.552143
+      },
+      "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-16T12:17:19+00:00",
+      "run": "20261216T121717Z",
+      "agent": "SKEPTIC",
+      "kind": "PASS",
+      "asset": "SOLUSDT",
+      "motivos": [
+        "nenhuma objeção encontrada"
+      ]
+    },
+    {
+      "t": "2026-12-16T12:17:19+00:00",
+      "run": "20261216T121717Z",
+      "agent": "RISK",
+      "kind": "APPROVE",
+      "asset": "SOLUSDT",
+      "qty": 4.43472,
+      "notional": 244.57,
+      "risco_max": 3.67,
+      "stop": 54.3218,
+      "target": 56.8064,
+      "notas": [
+        "tamanho reduzido pelo limite de exposição"
+      ]
+    },
+    {
+      "t": "2026-12-16T12:17:19+00:00",
+      "run": "20261216T121717Z",
+      "agent": "EXECUTOR",
+      "kind": "SIMULADO",
+      "asset": "SOLUSDT",
+      "qty": 4.43472,
+      "fill": 55.1976,
+      "stop": 54.3218,
+      "target": 56.8064,
+      "taxa": 0.2448
     }
   ],
   "regras": {
