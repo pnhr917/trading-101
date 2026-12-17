@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:16:18+00:00",
+  "updated": "2026-12-17T09:38:09+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -177,18 +177,6 @@
     "stops": 9
   },
   "events": [
-    {
-      "t": "2026-12-14T03:41:18+00:00",
-      "run": "20261214T034116Z",
-      "agent": "EXECUTOR",
-      "kind": "SIMULADO",
-      "asset": "SOLUSDT",
-      "qty": 4.25933,
-      "fill": 57.6488,
-      "stop": 56.9271,
-      "target": 59.0357,
-      "taxa": 0.2455
-    },
     {
       "t": "2026-12-14T05:52:27+00:00",
       "run": "20261214T055225Z",
@@ -994,6 +982,19 @@
         "atr_1h": 18.6271
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-17T09:38:09+00:00",
+      "run": "20261217T093808Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
