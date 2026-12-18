@@ -279,3 +279,4 @@
 {"t": "2026-12-18T19:42:06+00:00", "run": "20261218T194204Z", "agent": "SKEPTIC", "kind": "PASS", "asset": "ETHUSDT", "motivos": ["nenhuma objeção encontrada"]}
 {"t": "2026-12-18T19:42:06+00:00", "run": "20261218T194204Z", "agent": "RISK", "kind": "APPROVE", "asset": "ETHUSDT", "qty": 0.161043, "notional": 242.33, "risco_max": 4.67, "stop": 1475.74, "target": 1562.74, "notas": ["tamanho reduzido pelo limite de exposição"]}
 {"t": "2026-12-18T19:42:06+00:00", "run": "20261218T194204Z", "agent": "EXECUTOR", "kind": "SIMULADO", "asset": "ETHUSDT", "qty": 0.161043, "fill": 1505.74, "stop": 1475.74, "target": 1562.74, "taxa": 0.2425}
+{"t": "2026-12-18T23:36:18+00:00", "run": "20261218T233617Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
