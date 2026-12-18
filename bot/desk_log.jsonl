@@ -265,3 +265,5 @@
 {"t": "2026-12-17T21:08:50+00:00", "run": "20261217T210848Z", "agent": "SKEPTIC", "kind": "PASS", "asset": "XRPUSDT", "motivos": ["nenhuma objeção encontrada"]}
 {"t": "2026-12-17T21:08:50+00:00", "run": "20261217T210848Z", "agent": "RISK", "kind": "APPROVE", "asset": "XRPUSDT", "qty": 308.518, "notional": 243.48, "risco_max": 4.01, "stop": 0.776193, "target": 0.815214, "notas": ["tamanho reduzido pelo limite de exposição"]}
 {"t": "2026-12-17T21:08:50+00:00", "run": "20261217T210848Z", "agent": "EXECUTOR", "kind": "SIMULADO", "asset": "XRPUSDT", "qty": 308.518, "fill": 0.789595, "stop": 0.776193, "target": 0.815214, "taxa": 0.2436}
+{"t": "2026-12-18T01:25:41+00:00", "run": "20261218T012541Z", "agent": "LOGGER", "kind": "FECHO", "asset": "XRPUSDT", "motivo": "stop", "saida": 0.776193, "pnl": -4.62}
+{"t": "2026-12-18T01:25:42+00:00", "run": "20261218T012541Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}

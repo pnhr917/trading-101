@@ -1,27 +1,15 @@
 {
-  "updated": "2026-12-17T21:08:50+00:00",
+  "updated": "2026-12-18T01:25:42+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 973.69,
-  "pnl": -26.31,
-  "pnl_pct": -0.0263,
-  "cash": 730.08,
+  "equity": 969.31,
+  "pnl": -30.69,
+  "pnl_pct": -0.0307,
+  "cash": 969.31,
   "halted": false,
-  "open": [
-    {
-      "id": "XRPUSDT-20261217T210848Z",
-      "asset": "XRPUSDT",
-      "qty": 308.518,
-      "entry": 0.7895945999999999,
-      "stop": 0.776193,
-      "target": 0.815214,
-      "opened": "2026-12-17T21:08:50+00:00",
-      "last": 0.7895945999999999,
-      "fees": 0.24360414680279996
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "BTCUSDT-20261209T031425Z",
@@ -172,6 +160,21 @@
       "closed": "2026-12-16T21:39:49+00:00",
       "motivo": "stop",
       "pnl": -4.37
+    },
+    {
+      "id": "XRPUSDT-20261217T210848Z",
+      "asset": "XRPUSDT",
+      "qty": 308.518,
+      "entry": 0.7895945999999999,
+      "stop": 0.776193,
+      "target": 0.815214,
+      "opened": "2026-12-17T21:08:50+00:00",
+      "last": 0.7733,
+      "fees": 0.24360414680279996,
+      "exit": 0.776193,
+      "closed": "2026-12-18T01:25:41+00:00",
+      "motivo": "stop",
+      "pnl": -4.62
     }
   ],
   "stats": {
@@ -184,34 +187,11 @@
     "risk_reject": 0,
     "executor_simulado": 11,
     "executor_cancelado": 0,
-    "trades_fechados": 10,
-    "win_rate": 0.1,
-    "stops": 9
+    "trades_fechados": 11,
+    "win_rate": 0.091,
+    "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-14T12:45:50+00:00",
-      "run": "20261214T124548Z",
-      "agent": "SKEPTIC",
-      "kind": "KILL",
-      "asset": "DOGEUSDT",
-      "motivos": [
-        "conta spot: não é possível vender a descoberto"
-      ]
-    },
-    {
-      "t": "2026-12-14T14:58:11+00:00",
-      "run": "20261214T145810Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
     {
       "t": "2026-12-14T16:41:41+00:00",
       "run": "20261214T164140Z",
@@ -1007,6 +987,29 @@
       "stop": 0.776193,
       "target": 0.815214,
       "taxa": 0.2436
+    },
+    {
+      "t": "2026-12-18T01:25:41+00:00",
+      "run": "20261218T012541Z",
+      "agent": "LOGGER",
+      "kind": "FECHO",
+      "asset": "XRPUSDT",
+      "motivo": "stop",
+      "saida": 0.776193,
+      "pnl": -4.62
+    },
+    {
+      "t": "2026-12-18T01:25:42+00:00",
+      "run": "20261218T012541Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
