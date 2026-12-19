@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:57:10+00:00",
+  "updated": "2026-12-19T10:39:48+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,25 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-14T23:31:02+00:00",
-      "run": "20261214T233101Z",
-      "agent": "ANALYST",
-      "kind": "SIGNAL",
-      "asset": "BTCUSDT",
-      "direction": "SHORT",
-      "entry": 45626.8,
-      "stop": 46310.2,
-      "target": 44259.9,
-      "condicao": "Venda perto de 45626.8 enquanto SMA10 < SMA30; tese errada se o preço tocar 46310.2",
-      "metricas": {
-        "spread": 2.19e-07,
-        "profundidade_usd": 1519795,
-        "volume_24h_usd": 170931636,
-        "atr_1h": 455.642
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-14T23:31:02+00:00",
       "run": "20261214T233101Z",
@@ -1020,6 +1001,19 @@
     {
       "t": "2026-12-19T04:57:10+00:00",
       "run": "20261219T045709Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-19T10:39:48+00:00",
+      "run": "20261219T103947Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
