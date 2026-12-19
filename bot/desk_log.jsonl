@@ -283,3 +283,4 @@
 {"t": "2026-12-19T04:57:09+00:00", "run": "20261219T045709Z", "agent": "LOGGER", "kind": "FECHO", "asset": "ETHUSDT", "motivo": "alvo", "saida": 1562.74, "pnl": 8.68}
 {"t": "2026-12-19T04:57:10+00:00", "run": "20261219T045709Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-19T10:39:48+00:00", "run": "20261219T103947Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-19T15:50:18+00:00", "run": "20261219T155017Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
