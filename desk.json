@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:23:15+00:00",
+  "updated": "2026-12-20T19:15:29+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,19 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-15T03:41:49+00:00",
-      "run": "20261215T034147Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
     {
       "t": "2026-12-16T00:14:15+00:00",
       "run": "20261216T001414Z",
@@ -1022,6 +1009,19 @@
         "atr_1h": 0.000380714
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-20T19:15:29+00:00",
+      "run": "20261220T191528Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
