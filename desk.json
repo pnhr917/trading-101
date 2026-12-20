@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:49:29+00:00",
+  "updated": "2026-12-20T07:56:23+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,17 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-14T23:31:03+00:00",
-      "run": "20261214T233101Z",
-      "agent": "SKEPTIC",
-      "kind": "KILL",
-      "asset": "SOLUSDT",
-      "motivos": [
-        "conta spot: não é possível vender a descoberto",
-        "preço já fugiu do sinal"
-      ]
-    },
     {
       "t": "2026-12-14T23:31:03+00:00",
       "run": "20261214T233101Z",
@@ -1006,6 +995,19 @@
     {
       "t": "2026-12-20T01:49:29+00:00",
       "run": "20261220T014928Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-20T07:56:23+00:00",
+      "run": "20261220T075622Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
