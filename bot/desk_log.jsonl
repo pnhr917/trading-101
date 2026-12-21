@@ -306,3 +306,4 @@
 {"t": "2026-12-20T23:24:21+00:00", "run": "20261220T232420Z", "agent": "SKEPTIC", "kind": "KILL", "asset": "XRPUSDT", "motivos": ["conta spot: não é possível vender a descoberto", "preço já fugiu do sinal"]}
 {"t": "2026-12-21T05:20:29+00:00", "run": "20261221T052028Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-21T14:56:40+00:00", "run": "20261221T145639Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-21T22:31:06+00:00", "run": "20261221T223105Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
