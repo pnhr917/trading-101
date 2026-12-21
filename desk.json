@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:24:21+00:00",
+  "updated": "2026-12-21T05:20:29+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,18 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-16T12:17:18+00:00",
-      "run": "20261216T121717Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "SOLUSDT",
-      "direction": "LONG",
-      "trigger": "SMA10 cruzou acima da SMA30",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-16T12:00:00+00:00",
-      "price": 55.35
-    },
     {
       "t": "2026-12-16T12:17:19+00:00",
       "run": "20261216T121717Z",
@@ -1022,6 +1010,19 @@
       "motivos": [
         "conta spot: não é possível vender a descoberto",
         "preço já fugiu do sinal"
+      ]
+    },
+    {
+      "t": "2026-12-21T05:20:29+00:00",
+      "run": "20261221T052028Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
       ]
     }
   ],
