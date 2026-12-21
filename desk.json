@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:20:29+00:00",
+  "updated": "2026-12-21T14:56:40+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,25 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-16T12:17:19+00:00",
-      "run": "20261216T121717Z",
-      "agent": "ANALYST",
-      "kind": "SIGNAL",
-      "asset": "SOLUSDT",
-      "direction": "LONG",
-      "entry": 55.15,
-      "stop": 54.3218,
-      "target": 56.8064,
-      "condicao": "Compra perto de 55.15 enquanto SMA10 > SMA30; tese errada se o preço tocar 54.3218",
-      "metricas": {
-        "spread": 0.000181,
-        "profundidade_usd": 1388596,
-        "volume_24h_usd": 72978707,
-        "atr_1h": 0.552143
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-16T12:17:19+00:00",
       "run": "20261216T121717Z",
@@ -1015,6 +996,19 @@
     {
       "t": "2026-12-21T05:20:29+00:00",
       "run": "20261221T052028Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-21T14:56:40+00:00",
+      "run": "20261221T145639Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
