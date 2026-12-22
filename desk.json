@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:23:53+00:00",
+  "updated": "2026-12-22T19:11:52+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,16 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-16T21:39:49+00:00",
-      "run": "20261216T213948Z",
-      "agent": "LOGGER",
-      "kind": "FECHO",
-      "asset": "SOLUSDT",
-      "motivo": "stop",
-      "saida": 54.3218,
-      "pnl": -4.37
-    },
     {
       "t": "2026-12-16T21:39:50+00:00",
       "run": "20261216T213948Z",
@@ -1011,6 +1001,19 @@
     {
       "t": "2026-12-22T11:23:53+00:00",
       "run": "20261222T112353Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-22T19:11:52+00:00",
+      "run": "20261222T191151Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
