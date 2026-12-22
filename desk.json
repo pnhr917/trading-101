@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:31:06+00:00",
+  "updated": "2026-12-22T03:50:44+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,21 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-16T12:17:19+00:00",
-      "run": "20261216T121717Z",
-      "agent": "RISK",
-      "kind": "APPROVE",
-      "asset": "SOLUSDT",
-      "qty": 4.43472,
-      "notional": 244.57,
-      "risco_max": 3.67,
-      "stop": 54.3218,
-      "target": 56.8064,
-      "notas": [
-        "tamanho reduzido pelo limite de exposição"
-      ]
-    },
     {
       "t": "2026-12-16T12:17:19+00:00",
       "run": "20261216T121717Z",
@@ -1012,6 +997,19 @@
     {
       "t": "2026-12-21T22:31:06+00:00",
       "run": "20261221T223105Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-22T03:50:44+00:00",
+      "run": "20261222T035042Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
