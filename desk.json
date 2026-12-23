@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:11:52+00:00",
+  "updated": "2026-12-23T00:22:48+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -193,9 +193,9 @@
     }
   ],
   "stats": {
-    "scout_achados": 79,
+    "scout_achados": 80,
     "analyst_signal": 49,
-    "analyst_noise": 30,
+    "analyst_noise": 31,
     "skeptic_kill": 37,
     "skeptic_pass": 12,
     "risk_approve": 12,
@@ -207,31 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-16T21:39:50+00:00",
-      "run": "20261216T213948Z",
-      "agent": "SCOUT",
-      "kind": "SEM_ACHADOS",
-      "mercados": [
-        "BTCUSDT",
-        "ETHUSDT",
-        "SOLUSDT",
-        "XRPUSDT",
-        "DOGEUSDT"
-      ]
-    },
-    {
-      "t": "2026-12-17T02:16:15+00:00",
-      "run": "20261217T021614Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "BTCUSDT",
-      "direction": "LONG",
-      "trigger": "movimento 1h +1.50%",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-17T02:00:00+00:00",
-      "price": 45028.53
-    },
     {
       "t": "2026-12-17T02:16:15+00:00",
       "run": "20261217T021614Z",
@@ -1023,6 +998,35 @@
         "XRPUSDT",
         "DOGEUSDT"
       ]
+    },
+    {
+      "t": "2026-12-23T00:22:47+00:00",
+      "run": "20261223T002247Z",
+      "agent": "SCOUT",
+      "kind": "ACHADO",
+      "asset": "SOLUSDT",
+      "direction": "SHORT",
+      "trigger": "movimento 1h -2.27%",
+      "source": "MEXC API pública (velas 1h)",
+      "candle_close": "2026-12-23T00:00:00+00:00",
+      "price": 60.4
+    },
+    {
+      "t": "2026-12-23T00:22:48+00:00",
+      "run": "20261223T002247Z",
+      "agent": "ANALYST",
+      "kind": "NOISE",
+      "asset": "SOLUSDT",
+      "motivos": [
+        "tendência de curto prazo não confirma a direção"
+      ],
+      "metricas": {
+        "spread": 0.000166,
+        "profundidade_usd": 1196604,
+        "volume_24h_usd": 94912035,
+        "atr_1h": 0.888571
+      },
+      "fonte": "MEXC API pública"
     }
   ],
   "regras": {

@@ -310,3 +310,5 @@
 {"t": "2026-12-22T03:50:44+00:00", "run": "20261222T035042Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-22T11:23:53+00:00", "run": "20261222T112353Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
 {"t": "2026-12-22T19:11:52+00:00", "run": "20261222T191151Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-23T00:22:47+00:00", "run": "20261223T002247Z", "agent": "SCOUT", "kind": "ACHADO", "asset": "SOLUSDT", "direction": "SHORT", "trigger": "movimento 1h -2.27%", "source": "MEXC API pública (velas 1h)", "candle_close": "2026-12-23T00:00:00+00:00", "price": 60.4}
+{"t": "2026-12-23T00:22:48+00:00", "run": "20261223T002247Z", "agent": "ANALYST", "kind": "NOISE", "asset": "SOLUSDT", "motivos": ["tendência de curto prazo não confirma a direção"], "metricas": {"spread": 0.000166, "profundidade_usd": 1196604, "volume_24h_usd": 94912035, "atr_1h": 0.888571}, "fonte": "MEXC API pública"}
