@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:22:48+00:00",
+  "updated": "2026-12-23T07:07:37+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,18 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-17T02:16:15+00:00",
-      "run": "20261217T021614Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "ETHUSDT",
-      "direction": "LONG",
-      "trigger": "movimento 1h +1.67%",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-17T02:00:00+00:00",
-      "price": 1393.16
-    },
     {
       "t": "2026-12-17T02:16:17+00:00",
       "run": "20261217T021614Z",
@@ -1027,6 +1015,19 @@
         "atr_1h": 0.888571
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-23T07:07:37+00:00",
+      "run": "20261223T070736Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
