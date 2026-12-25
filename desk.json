@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:16:58+00:00",
+  "updated": "2026-12-25T17:39:35+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,18 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-17T21:08:50+00:00",
-      "run": "20261217T210848Z",
-      "agent": "EXECUTOR",
-      "kind": "SIMULADO",
-      "asset": "XRPUSDT",
-      "qty": 308.518,
-      "fill": 0.789595,
-      "stop": 0.776193,
-      "target": 0.815214,
-      "taxa": 0.2436
-    },
     {
       "t": "2026-12-18T01:25:41+00:00",
       "run": "20261218T012541Z",
@@ -1006,6 +994,19 @@
     {
       "t": "2026-12-25T10:16:58+00:00",
       "run": "20261225T101657Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-25T17:39:35+00:00",
+      "run": "20261225T173934Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
