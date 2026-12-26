@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:45:03+00:00",
+  "updated": "2026-12-26T16:15:48+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -207,16 +207,6 @@
     "stops": 10
   },
   "events": [
-    {
-      "t": "2026-12-18T08:03:24+00:00",
-      "run": "20261218T080322Z",
-      "agent": "SKEPTIC",
-      "kind": "KILL",
-      "asset": "ETHUSDT",
-      "motivos": [
-        "conta spot: não é possível vender a descoberto"
-      ]
-    },
     {
       "t": "2026-12-18T08:03:25+00:00",
       "run": "20261218T080322Z",
@@ -1008,6 +998,19 @@
     {
       "t": "2026-12-26T09:45:03+00:00",
       "run": "20261226T094502Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
+    },
+    {
+      "t": "2026-12-26T16:15:48+00:00",
+      "run": "20261226T161547Z",
       "agent": "SCOUT",
       "kind": "SEM_ACHADOS",
       "mercados": [
