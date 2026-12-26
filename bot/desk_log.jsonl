@@ -329,3 +329,4 @@
 {"t": "2026-12-25T22:45:46+00:00", "run": "20261225T224545Z", "agent": "ANALYST", "kind": "SIGNAL", "asset": "SOLUSDT", "direction": "SHORT", "entry": 61.38, "stop": 62.1011, "target": 59.9379, "condicao": "Venda perto de 61.38 enquanto SMA10 < SMA30; tese errada se o preço tocar 62.1011", "metricas": {"spread": 0.000163, "profundidade_usd": 875207, "volume_24h_usd": 66279744, "atr_1h": 0.480714}, "fonte": "MEXC API pública"}
 {"t": "2026-12-25T22:45:46+00:00", "run": "20261225T224545Z", "agent": "SKEPTIC", "kind": "KILL", "asset": "SOLUSDT", "motivos": ["conta spot: não é possível vender a descoberto"]}
 {"t": "2026-12-26T02:54:36+00:00", "run": "20261226T025435Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2026-12-26T09:45:03+00:00", "run": "20261226T094502Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
