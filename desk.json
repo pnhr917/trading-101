@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T01:39:30+00:00",
+  "updated": "2026-12-31T09:17:25+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
   "capital_inicial": 1000,
-  "equity": 971.47,
-  "pnl": -28.53,
-  "pnl_pct": -0.0285,
+  "equity": 971.93,
+  "pnl": -28.07,
+  "pnl_pct": -0.0281,
   "cash": 485.16,
   "halted": false,
   "open": [
@@ -18,7 +18,7 @@
       "stop": 50225.0,
       "target": 52502.1,
       "opened": "2026-12-31T01:39:28+00:00",
-      "last": 51027.511005,
+      "last": 51079.64,
       "fees": 0.24319660717471997
     },
     {
@@ -29,7 +29,7 @@
       "stop": 1608.89,
       "target": 1691.54,
       "opened": "2026-12-31T01:39:29+00:00",
-      "last": 1637.728455,
+      "last": 1639.12,
       "fees": 0.24312078914475
     }
   ],
@@ -260,16 +260,6 @@
     "stops": 12
   },
   "events": [
-    {
-      "t": "2026-12-26T20:47:10+00:00",
-      "run": "20261226T204708Z",
-      "agent": "SKEPTIC",
-      "kind": "PASS",
-      "asset": "ETHUSDT",
-      "motivos": [
-        "nenhuma objeção encontrada"
-      ]
-    },
     {
       "t": "2026-12-26T20:47:10+00:00",
       "run": "20261226T204708Z",
@@ -1080,6 +1070,19 @@
         "atr_1h": 0.000492857
       },
       "fonte": "MEXC API pública"
+    },
+    {
+      "t": "2026-12-31T09:17:25+00:00",
+      "run": "20261231T091724Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     }
   ],
   "regras": {
