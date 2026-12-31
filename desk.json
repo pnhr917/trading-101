@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:50:39+00:00",
+  "updated": "2026-12-31T23:27:15+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -267,18 +267,6 @@
     "stops": 14
   },
   "events": [
-    {
-      "t": "2026-12-27T14:27:41+00:00",
-      "run": "20261227T142740Z",
-      "agent": "SCOUT",
-      "kind": "ACHADO",
-      "asset": "SOLUSDT",
-      "direction": "SHORT",
-      "trigger": "volume 2.6x a média de 20h",
-      "source": "MEXC API pública (velas 1h)",
-      "candle_close": "2026-12-27T14:00:00+00:00",
-      "price": 60.14
-    },
     {
       "t": "2026-12-27T14:27:41+00:00",
       "run": "20261227T142740Z",
@@ -1092,6 +1080,19 @@
       "asset": "XRPUSDT",
       "motivos": [
         "conta spot: não é possível vender a descoberto"
+      ]
+    },
+    {
+      "t": "2026-12-31T23:27:15+00:00",
+      "run": "20261231T232714Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
       ]
     }
   ],
