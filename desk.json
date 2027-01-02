@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:10:24+00:00",
+  "updated": "2027-01-02T03:20:51+00:00",
   "status": "ok",
   "modo": "SIMULAÇÃO",
   "started": "2026-12-08T23:40:27+00:00",
@@ -282,23 +282,6 @@
     "stops": 15
   },
   "events": [
-    {
-      "t": "2026-12-30T06:01:56+00:00",
-      "run": "20261230T060154Z",
-      "agent": "ANALYST",
-      "kind": "NOISE",
-      "asset": "DOGEUSDT",
-      "motivos": [
-        "tendência de curto prazo não confirma a direção"
-      ],
-      "metricas": {
-        "spread": 0.000214,
-        "profundidade_usd": 1253701,
-        "volume_24h_usd": 8579523,
-        "atr_1h": 0.000335714
-      },
-      "fonte": "MEXC API pública"
-    },
     {
       "t": "2026-12-30T14:05:40+00:00",
       "run": "20261230T140539Z",
@@ -1102,6 +1085,19 @@
       "asset": "DOGEUSDT",
       "motivos": [
         "conta spot: não é possível vender a descoberto"
+      ]
+    },
+    {
+      "t": "2027-01-02T03:20:51+00:00",
+      "run": "20270102T032049Z",
+      "agent": "SCOUT",
+      "kind": "SEM_ACHADOS",
+      "mercados": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
       ]
     }
   ],
