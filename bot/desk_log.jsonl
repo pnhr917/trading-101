@@ -433,3 +433,4 @@
 {"t": "2027-01-01T22:10:24+00:00", "run": "20270101T221021Z", "agent": "ANALYST", "kind": "SIGNAL", "asset": "DOGEUSDT", "direction": "SHORT", "entry": 0.04441, "stop": 0.045055, "target": 0.04312, "condicao": "Venda perto de 0.04441 enquanto SMA10 < SMA30; tese errada se o preço tocar 0.045055", "metricas": {"spread": 0.000225, "profundidade_usd": 1158273, "volume_24h_usd": 6687559, "atr_1h": 0.00043}, "fonte": "MEXC API pública"}
 {"t": "2027-01-01T22:10:24+00:00", "run": "20270101T221021Z", "agent": "SKEPTIC", "kind": "KILL", "asset": "DOGEUSDT", "motivos": ["conta spot: não é possível vender a descoberto"]}
 {"t": "2027-01-02T03:20:51+00:00", "run": "20270102T032049Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
+{"t": "2027-01-02T11:19:38+00:00", "run": "20270102T111937Z", "agent": "SCOUT", "kind": "SEM_ACHADOS", "mercados": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT"]}
